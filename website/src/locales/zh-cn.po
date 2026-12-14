@@ -161,6 +161,10 @@ msgstr "申请时间"
 msgid "Apply"
 msgstr "申请"
 
+msgctxt "beta test key"
+msgid "Apply"
+msgstr "应用"
+
 msgid "Apply Now"
 msgstr "立即申请"
 
@@ -281,6 +285,9 @@ msgstr "成为管制员"
 msgid "Beijing FIR Airspace"
 msgstr "北京飞行情报区空域"
 
+msgid "Beta test key"
+msgstr "测试版密钥"
+
 msgid "Book"
 msgstr "预订"
 
@@ -386,8 +393,14 @@ msgstr "中文说明"
 msgid "Chinese name"
 msgstr "中文名称"
 
+msgid "Choose a ZIP that is 64 MiB or smaller."
+msgstr "请选择不超过 64 MiB 的 ZIP 文件。"
+
 msgid "CID"
 msgstr "CID"
+
+msgid "Clear"
+msgstr "清除"
 
 msgid "Clear the selection to show all enabled radars."
 msgstr "清除选择可显示所有已启用雷达的覆盖范围。"
@@ -415,6 +428,9 @@ msgstr "管制"
 
 msgid "Controller"
 msgstr "管制员"
+
+msgid "Controller access required."
+msgstr "需要管制员权限。"
 
 msgid "Controller Application"
 msgstr "管制员申请"
@@ -566,6 +582,15 @@ msgstr "分部主席"
 
 msgid "Division Policies"
 msgstr "分部政策"
+
+msgid "Download"
+msgstr "下载"
+
+msgid "Download {version}"
+msgstr "下载 {version}"
+
+msgid "Download failed"
+msgstr "下载失败"
 
 msgid "Drag CSV here or click to select files"
 msgstr "在此处拖放 CSV 文件或者点击此处选择文件"
@@ -725,6 +750,9 @@ msgstr "无法加载活动。"
 
 msgid "Failed to load past events."
 msgstr "加载历史活动失败。"
+
+msgid "Failed to load releases"
+msgstr "加载版本列表失败"
 
 msgid "Failed to load sector data."
 msgstr "加载扇区数据失败。"
@@ -1025,6 +1053,9 @@ msgstr "符合指定航路"
 msgid "Maximum available coverage range"
 msgstr "最大可用覆盖范围"
 
+msgid "Maximum file size is 64 MiB."
+msgstr "文件大小上限为 64 MiB。"
+
 msgid "Meeting Notes"
 msgstr "会议记录"
 
@@ -1057,6 +1088,18 @@ msgstr "公制单数飞行高度层（米）"
 
 msgid "Military"
 msgstr "军用"
+
+msgid "Minimum launcher version"
+msgstr "最低启动器版本"
+
+msgid "Minimum launcher version (optional)"
+msgstr "最低启动器版本（选填）"
+
+msgid "Minimum sector version"
+msgstr "最低扇区版本"
+
+msgid "Minimum sector version (optional)"
+msgstr "最低扇区版本（选填）"
 
 msgid "Minimum State"
 msgstr "最低权限"
@@ -1126,6 +1169,9 @@ msgstr "没有权限"
 
 msgid "No region loaded"
 msgstr "尚未加载区域"
+
+msgid "No releases available."
+msgstr "暂无可用版本。"
 
 msgid "No results."
 msgstr "无结果。"
@@ -1328,6 +1374,18 @@ msgstr "已拒绝"
 msgid "Release"
 msgstr "取消预订"
 
+msgid "Release {publishedVersion} was published."
+msgstr "版本 {publishedVersion} 已发布。"
+
+msgid "Release upload failed"
+msgstr "版本上传失败"
+
+msgid "Release version"
+msgstr "发布版本"
+
+msgid "Release ZIP"
+msgstr "发布用 ZIP 文件"
+
 msgid "Remark"
 msgstr "备注"
 
@@ -1468,6 +1526,9 @@ msgstr "收起"
 
 msgid "Show more"
 msgstr "显示更多"
+
+msgid "Size"
+msgstr "文件大小"
 
 msgid "Slots"
 msgstr "时刻"
@@ -1788,6 +1849,18 @@ msgstr "上传"
 msgid "Upload image"
 msgstr "上传图片"
 
+msgid "Upload Release"
+msgstr "上传版本"
+
+msgid "Upload vatSys Release"
+msgstr "上传 vatSys 扇区版本"
+
+msgid "Use a strong key with letters, numbers, underscores, or hyphens."
+msgstr "请使用高强度密钥，可包含字母、数字、下划线或连字符。"
+
+msgid "Use AIRAC.VERSION for stable releases or AIRAC.VERSION-beta for beta releases."
+msgstr "正式版使用 AIRAC.VERSION 格式，测试版使用 AIRAC.VERSION-beta 格式。"
+
 msgid "Use up to 32 letters, digits, underscores or asterisks."
 msgstr "最多 32 个字母、数字、下划线或星号。"
 
@@ -1835,6 +1908,9 @@ msgstr "VATSIM 中国分部 · VATPRC"
 
 msgid "VATSIM P.R.China Division"
 msgstr "VATSIM 中国分部"
+
+msgid "vatSys Releases"
+msgstr "vatSys 扇区版本"
 
 msgid "VFR Policy"
 msgstr "目视飞行规则"

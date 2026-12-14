@@ -18,6 +18,7 @@ import { Route as DocLoaRouteImport } from './routes/_doc/loa'
 import { Route as DocSopRouteImport } from './routes/_doc/sop'
 import { Route as AirspaceRadarCoverageRouteImport } from './routes/airspace/radar-coverage'
 import { Route as AuthCallbackRouteImport } from './routes/auth/callback'
+import { Route as ControllerSectorReleasesRouteImport } from './routes/controller/sector-releases'
 import { Route as ControllersIndexRouteImport } from './routes/controllers/index'
 import { Route as DocsSplatRouteImport } from './routes/docs/$'
 import { Route as EventsIndexRouteImport } from './routes/events/index'
@@ -108,6 +109,12 @@ const AuthCallbackRoute = AuthCallbackRouteImport.update({
   path: '/auth/callback',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ControllerSectorReleasesRoute =
+  ControllerSectorReleasesRouteImport.update({
+    id: '/controller/sector-releases',
+    path: '/controller/sector-releases',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ControllersIndexRoute = ControllersIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -349,6 +356,7 @@ export interface FileRoutesByFullPath {
   '/sop': typeof DocSopRoute
   '/airspace/radar-coverage': typeof AirspaceRadarCoverageRoute
   '/auth/callback': typeof AuthCallbackRoute
+  '/controller/sector-releases': typeof ControllerSectorReleasesRoute
   '/docs/$': typeof DocsSplatRoute
   '/events/$id': typeof EventsIdRoute
   '/events/audit': typeof EventsAuditRoute
@@ -401,6 +409,7 @@ export interface FileRoutesByTo {
   '/sop': typeof DocSopRoute
   '/airspace/radar-coverage': typeof AirspaceRadarCoverageRoute
   '/auth/callback': typeof AuthCallbackRoute
+  '/controller/sector-releases': typeof ControllerSectorReleasesRoute
   '/docs/$': typeof DocsSplatRoute
   '/events/$id': typeof EventsIdRoute
   '/events/audit': typeof EventsAuditRoute
@@ -457,6 +466,7 @@ export interface FileRoutesById {
   '/_doc/sop': typeof DocSopRoute
   '/airspace/radar-coverage': typeof AirspaceRadarCoverageRoute
   '/auth/callback': typeof AuthCallbackRoute
+  '/controller/sector-releases': typeof ControllerSectorReleasesRoute
   '/docs/$': typeof DocsSplatRoute
   '/events/$id': typeof EventsIdRoute
   '/events/audit': typeof EventsAuditRoute
@@ -514,6 +524,7 @@ export interface FileRouteTypes {
     | '/sop'
     | '/airspace/radar-coverage'
     | '/auth/callback'
+    | '/controller/sector-releases'
     | '/docs/$'
     | '/events/$id'
     | '/events/audit'
@@ -566,6 +577,7 @@ export interface FileRouteTypes {
     | '/sop'
     | '/airspace/radar-coverage'
     | '/auth/callback'
+    | '/controller/sector-releases'
     | '/docs/$'
     | '/events/$id'
     | '/events/audit'
@@ -621,6 +633,7 @@ export interface FileRouteTypes {
     | '/_doc/sop'
     | '/airspace/radar-coverage'
     | '/auth/callback'
+    | '/controller/sector-releases'
     | '/docs/$'
     | '/events/$id'
     | '/events/audit'
@@ -677,6 +690,7 @@ export interface RootRouteChildren {
   DocSopRoute: typeof DocSopRoute
   AirspaceRadarCoverageRoute: typeof AirspaceRadarCoverageRoute
   AuthCallbackRoute: typeof AuthCallbackRoute
+  ControllerSectorReleasesRoute: typeof ControllerSectorReleasesRoute
   DocsSplatRoute: typeof DocsSplatRoute
   NavdataPreferredRoutesRoute: typeof NavdataPreferredRoutesRoute
   UsersAuditRoute: typeof UsersAuditRoute
@@ -771,6 +785,13 @@ declare module '@tanstack/react-router' {
       path: '/auth/callback'
       fullPath: '/auth/callback'
       preLoaderRoute: typeof AuthCallbackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/controller/sector-releases': {
+      id: '/controller/sector-releases'
+      path: '/controller/sector-releases'
+      fullPath: '/controller/sector-releases'
+      preLoaderRoute: typeof ControllerSectorReleasesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/controllers/': {
@@ -1161,6 +1182,7 @@ const rootRouteChildren: RootRouteChildren = {
   DocSopRoute: DocSopRoute,
   AirspaceRadarCoverageRoute: AirspaceRadarCoverageRoute,
   AuthCallbackRoute: AuthCallbackRoute,
+  ControllerSectorReleasesRoute: ControllerSectorReleasesRoute,
   DocsSplatRoute: DocsSplatRoute,
   NavdataPreferredRoutesRoute: NavdataPreferredRoutesRoute,
   UsersAuditRoute: UsersAuditRoute,
